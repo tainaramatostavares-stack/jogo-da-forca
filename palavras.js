@@ -1,7 +1,8 @@
-palavras = [
-    "java", "oracle" , "desafio"
-]
-const palavraSecreta = palavras[Math.floor(Math.random() * palavras.length)]
+const palavras = [
+    "java", "oracle", "desafio", "codigo", "sistema", "rede"
+];
 
-const letrasErradas = []
-const letrasCorretas = [];
+let palavraSecreta = palavras[Math.floor(Math.random() * palavras.length)];
+
+let letrasErradas = [];
+let letrasCorretas = [];
